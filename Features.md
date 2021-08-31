@@ -70,7 +70,7 @@ This whole section is going to get heavily re-written very soon i'm just getting
 
 ***
 
-<h1 align="center">FBX Export Script</h1>
+<h1 align="center">FBX Import Script</h1>
 
 - *File > Import > Mr Mannequins FBX*
 - My FBX import script that handles scaling and optionally bakes animation to applicable armature controls.
