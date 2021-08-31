@@ -10,3 +10,11 @@
 - If you want to clone and work with the repo locally you will need to extract any/all resources folders and their contents from the .zip files and then paste them into your local repo.
 
 I'll add an instructional video and images here when i get the time.
+
+***
+
+<h1 align="center">Quick & Painless Export</h1>
+
+Just watch the [Video](https://youtu.be/YYtxPkes4Rs) in 2k or 4k for the best transcoding quality from YouTube!
+
+(Until i have the time to get this written up properly lol)
