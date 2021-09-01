@@ -1,4 +1,4 @@
-![Cover Image](images\MrMannequins_Cover.png)
+![Cover Image](images/MrMannequins_Cover.png)
 
 ***
 
