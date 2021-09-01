@@ -1,4 +1,7 @@
+![Cover Image](images\MrMannequins_Cover.png)
+
 ***
+
 <h1 align="center">About</h1>
 
 Right! So many people have asked for written documentation... and here it is! Lets get all this stuff out of my readme and better organised!
