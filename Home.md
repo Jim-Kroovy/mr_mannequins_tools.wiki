@@ -4,11 +4,17 @@
 
 <h1 align="center">About</h1>
 
-Right! So many people have asked for written documentation... and here it is! Lets get all this stuff out of my readme and better organised!
+Mr Mannequins Tools is what it is, tools for working with the UE4 mannequin from Blender. You can import mannequin animations/meshes, edit them and send them straight back to where they came from as smoothly as possible given Blenders FBX export script is a little... hacky. As of update 1.4.0 i have refactored Mr Mannequins Tools into being purely animation ready mannequin templates and my own import/export logic. 
 
-First a little bit about me and this project...
+Mr Mannequins Tools includes several of the add-ons from my [B.L.E.N.D](https://github.com/Jim-Kroovy/B.L.E.N.D) add-on collection. All the rigging, animation retargeting and other bits and bobs that were originally included have been removed, improved, tested by professionals and compiled into their own add-ons, this way they can be more available to all Blenderers. (Aaand Mr Mannequins is no longer too big for me to easily make changes/fixes/updates).
 
-- **Want to get to know me a little?** Hello i'm Jim and i have been working with Blender and UE4 since 2014 and Python since 2018 and i have learned many little tricks and become very familiar with almost every aspect of the Blender API and UE4 Blueprints. I thoroughly enjoy writing Python and i can easily spend 12-16 hours a day working in Blender on add-ons if i get the chance. So far i haven't found anything i can't do in Unreal Engine and i pride myself on the game logic i'm capable of producing. I'm strongest with Armatures and Rigging and weakest with Materials and Lighting.
+Everything in Mr Mannequins Tools should work fine with [Send To Unreal](https://github.com/EpicGames/BlenderTools) now that it supports any scene unit scale. I still find Mr Mannequins pipeline is about 2-3 times faster so i will always keep my export code updated with Blenders future releases and may continue to implement improvements.
+
+I do not and will never support UE to Rigify as i would rather dig out my spleen with a rusty spoon than use a rigging add-on that i did not code myself... So please stop bugging me about Rigify, Auto Rig Pro, Rokoko and any other add-ons... Too many people keep asking me for help with them... i've tried them all and they are good but do not meet my standards or work for most of my use cases. It is not my problem if other add-ons do not work with mine. 
+
+If you have general Blender + UE questions and issues feel free to join [Mr Mannequins Army](https://discord.gg/wkPZJaH) on discord to ask me and some of the experienced users of the add-on for help with Blender and Unreal Engine!
+
+- **Want to get to know me a little?** Hello i'm Jim and i have been working with Blender and UE4 since 2014 and Python since 2018 and i have learned many little tricks and become very familiar with almost every aspect of the Blender API and UE4 Blueprints. I thoroughly enjoy writing Python and i can easily spend 12-16 hours a day working in Blender on add-ons (if i get the chance). So far i haven't found anything i can't do in Unreal Engine and i pride myself on the game logic i'm capable of producing. I'm strongest with Armatures and Rigging and weakest with Materials and Lighting.
 
 - **Please report bugs!** As long as it's not a bug involving other add-ons i will probably take a look at it. See below.
 
@@ -22,7 +28,7 @@ First a little bit about me and this project...
 
 <h1 align="center">Support Development</h1>
 
-*Please consider supporting financially! More help means more time i can put into updates, new features and support*
+*Please consider supporting financially! More help means more time i can put into updates, new features and support!*
 
 - Donate to the add-on on [Gumroad](https://gumroad.com/jimkroovy)
 - Purchase on [Blender Market](https://blendermarket.com/products/mr-mannequins-tools) - Gives the Blender Foundation 10% of profits.
@@ -51,9 +57,8 @@ If you want to stay up to date on what i'm working on you can also subscribe/fol
 - Nothing too ridiculous, i'm up for a challenge but there are limitations. *(i'm not doing custom Blender builds lol)*
 
 ***
-<h1 align="center">License Overview</h1>
 
-*The boring stuff i need to keep myself and my creations safe*
+<h1 align="center">License Overview</h1>
 
 **GNU GPL 3.0**
 - All Python scripts used in Blender add-ons must have a GNU GPL compatible license. All the python scripting in the add-on(s) have a GNU GPL 3.0 License.

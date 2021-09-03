@@ -89,9 +89,13 @@ This whole section is going to get heavily re-written very soon i'm just getting
 - *Properties > Data > Deform Controls* 
 - Builds control bones that manipulate deformation bones indirectly to maintain compatibility between other applications.
 
+I need to add better docs for it still but for now you can watch the [Quick Add-on Guide](https://youtu.be/cOGX3NbI53Y) for my deformation controls.
+
 ***
 
 <h1 align="center">Armature Rigging Modules</h1>
 
 - *Properties > Data > Rigging Modules* 
 - Adds modular rigging with advanced pose controls and scripted mechanics to almost any armature.
+
+I need to add better docs for it still but for now you can watch the [Quick Add-on Guide](https://youtu.be/Ts9LModAFp4) for my rigging modules.
